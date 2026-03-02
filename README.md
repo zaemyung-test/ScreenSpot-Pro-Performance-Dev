@@ -1,0 +1,3 @@
+- ScreenSpotFormer, 31.1%, https://github.com/example/ScreenSpotFormer
+- GUI-Detect v2, 22.9%, https://github.com/example/gui-detect
+- SpotNet, 11.3%, https://github.com/example/spotnet
